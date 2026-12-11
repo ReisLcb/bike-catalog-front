@@ -25,6 +25,7 @@ export default defineConfig({
         changeOrigin: true,
       },
     },
+    allowedHosts: ['bike-catalog-front-1.onrender.com'],
   },
   build: {
     outDir: 'dist',
