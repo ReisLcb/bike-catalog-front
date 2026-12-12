@@ -19,6 +19,7 @@ export default defineConfig({
   server: {
     port: 5173,
     host: true,
+    allowedHosts: ['bike-catalog-front-1.onrender.com'],
   },
   build: {
     outDir: 'dist',
