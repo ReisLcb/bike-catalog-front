@@ -17,16 +17,8 @@ export default defineConfig({
     },
   },
   server: {
-    port: 3000,
+    port: 5173,
     host: true,
-    proxy: {
-      '/api': {
-        target: 'http://localhost:3000',
-        changeOrigin: true,
-        rewrite: (path) => path.replace(/^\/api\/v1/, ''),
-      },
-    },
-    allowedHosts: ['bike-catalog-front-1.onrender.com'],
   },
   build: {
     outDir: 'dist',
